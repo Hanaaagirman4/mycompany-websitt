@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1E2F28;
+    color: #F5F5F5;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #D4AF37;
+}
+
+.language-buttons button {
+    background: #D4AF37;
+    border: none;
+    padding: 6px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    color: #D4AF37;
+    font-size: 36px;
+}
+
+.main-btn {
+    background: #D4AF37;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.services {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #A8D5BA;
+    color: #1E2F28;
+}
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: none;
+}
+
+button {
+    background: #D4AF37;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+}

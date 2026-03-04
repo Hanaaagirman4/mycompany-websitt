@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company With Solutions23</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Company With Solutions23</div>
+
+    <div class="language-buttons">
+        <button onclick="setLanguage('en')">EN</button>
+        <button onclick="setLanguage('ar')">AR</button>
+        <button onclick="setLanguage('tr')">TR</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h1 id="hero-title"></h1>
+    <p id="hero-text"></p>
+    <a href="#contact" class="main-btn" id="hero-btn"></a>
+</section>
+
+<section class="services">
+    <h2 id="services-title"></h2>
+</section>
+
+<section id="contact" class="contact">
+    <h2 id="contact-title"></h2>
+
+    <form id="contact-form">
+        <input type="text" name="name" id="name" required>
+        <input type="tel" name="phone" id="phone" required>
+        <input type="email" name="email" id="email">
+        <textarea name="message" id="message"></textarea>
+        <button type="submit" id="submit-btn"></button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Company With Solutions23
+</footer>
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
